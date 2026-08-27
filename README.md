@@ -121,7 +121,9 @@ Facilitar la administración de productos farmacéuticos, optimizando procesos d
 ## 🖥️ Vistas del Sistema
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Galería-6%20Vistas%20del%20Sistema-4CAF50?style=for-the-badge&logo=github&logoColor=white" alt="Galería de Vistas" />
+  <a href="https://github.com/darwinjcn/inventario-farmacia/tree/main/captures/vistas-del-sistema" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Galería-6%20Vistas%20del%20Sistema-4CAF50?style=for-the-badge&logo=github&logoColor=white" alt="Galería de Vistas" />
+  </a>
 </p>
 
 ### Capturas de Pantalla de la Aplicación
