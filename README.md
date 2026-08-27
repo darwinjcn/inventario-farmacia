@@ -34,7 +34,6 @@
   </a>
 </p>
 
----
 
 ---
 
@@ -73,40 +72,113 @@ Facilitar la administración de productos farmacéuticos, optimizando procesos d
 
 ## 🖼️ Diagramas de Caso de Uso
 
+### Diagrama de Casos de Uso del Sistema
 
-| Diagrama                 | Vista Previa    | Enlace                                                                                                                      |
-| ------------------------ | --------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| **Caso de Uso (HTML)**   | Caso de Uso     | [Ver HTML](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.html) |
-| **Caso de Uso (Imagen)** | Caso de Uso JPG | [Ver JPG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.jpg)   |
+<p align="center">
+  <strong>Vista HTML Interactiva:</strong><br>
+  <a href="https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.html" target="_blank">
+    <img src="https://img.shields.io/badge/Ver%20HTML-Diagrama-007ACC?style=for-the-badge&logo=html5&logoColor=white" alt="Ver HTML" />
+  </a>
+</p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.jpg" alt="Diagrama de Casos de Uso - Farmacia" width="100%" />
+</p>
+
+<p align="center">
+  <em>Diagrama completo de casos de uso del sistema de inventario</em>
+</p>
 
 ---
 
 ## 🗃️ Diagramas de Base de Datos
 
+### Modelo Entidad-Relación (ERD)
 
-| Diagrama             | Vista Previa     | Enlace                                                                                                                        |
-| -------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Diagrama ERD**     | Diagrama ERD     | [Ver PNG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/diagrama-erd-inventario_farmacia_bbdd.png) |
-| **Vista phpMyAdmin** | Vista phpMyAdmin | [Ver PNG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/vista-phpmyadmin.png)                      |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/bbdd/diagrama-erd-inventario_farmacia_bbdd.png" alt="Diagrama ERD - Base de Datos" width="100%" />
+</p>
 
+<p align="center">
+  <em>Diagrama entidad-relación completo de la base de datos</em>
+</p>
 
-> **Documentación adicional:** [Diagrama ERD DBeaver (PDF)](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/generar-DER-ERD-dbeaver.pdf)
+### Vista en phpMyAdmin
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/bbdd/vista-phpmyadmin.png" alt="Vista phpMyAdmin - Estructura de Tablas" width="100%" />
+</p>
+
+<p align="center">
+  <em>Estructura de tablas visualizada en phpMyAdmin</em>
+</p>
+
+> ** Documentación adicional:** [Cómo generar DER/ERD en DBeaver (PDF)](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/generar-DER-ERD-dbeaver.pdf)
 
 ---
 
+
 ## 🖥️ Vistas del Sistema
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Galería-6%20Vistas%20del%20Sistema-4CAF50?style=for-the-badge&logo=github&logoColor=white" alt="Galería de Vistas" />
+</p>
 
-| #   | Vista                        | Miniatura             | Enlace                                                                                                                                      |
-| --- | ---------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Pantalla Principal**       | Pantalla Principal    | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/01.pantalla-principal.png)              |
-| 2   | **Listado de Medicamentos**  | Listado Medicamentos  | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/02.listado-medicamentos.png)            |
-| 3   | **Listado de Laboratorios**  | Listado Laboratorios  | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/03.listado-laboratorios.png)            |
-| 4   | **Listado de Categorías**    | Listado Categorías    | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/04.listado-categorias.png)              |
-| 5   | **Listado de Proveedores**   | Listado Proveedores   | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/05.listado-proveedores.png)             |
-| 6   | **Historial de Movimientos** | Historial Movimientos | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/06.historial-movimiento-inventario.png) |
+### Capturas de Pantalla de la Aplicación
 
+<details open>
+<summary><strong> Pantalla Principal</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/01.pantalla-principal.png" alt="Pantalla Principal del Sistema" width="100%" />
+</p>
+<p align="center"><em>Dashboard principal con resumen del inventario</em></p>
+</details>
+
+<details>
+<summary><strong>💊 Listado de Medicamentos</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/02.listado-medicamentos.png" alt="Listado de Medicamentos" width="100%" />
+</p>
+<p align="center"><em>Gestión completa de medicamentos y productos</em></p>
+</details>
+
+<details>
+<summary><strong>🏭 Listado de Laboratorios</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/03.listado-laboratorios.png" alt="Listado de Laboratorios" width="100%" />
+</p>
+<p align="center"><em>Administración de laboratorios farmacéuticos</em></p>
+</details>
+
+<details>
+<summary><strong> Listado de Categorías</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/04.listado-categorias.png" alt="Listado de Categorías" width="100%" />
+</p>
+<p align="center"><em>Clasificación de productos por categorías</em></p>
+</details>
+
+<details>
+<summary><strong>🚚 Listado de Proveedores</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/05.listado-proveedores.png" alt="Listado de Proveedores" width="100%" />
+</p>
+<p align="center"><em>Gestión de proveedores y contactos</em></p>
+</details>
+
+<details>
+<summary><strong>📊 Historial de Movimientos de Inventario</strong></summary>
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/darwinjcn/inventario-farmacia/main/captures/vistas-del-sistema/06.historial-movimiento-inventario.png" alt="Historial de Movimientos" width="100%" />
+</p>
+<p align="center"><em>Registro y trazabilidad de todos los movimientos</em></p>
+</details>
 
 ---
 
