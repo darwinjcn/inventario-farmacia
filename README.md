@@ -1,12 +1,12 @@
 # 🏥 Sistema de Inventario para Farmacia
 
-> **Versión:** 1.0.0 | **Estado:** En Desarrollo | **Lenguaje:** PHP (Laravel)
+> **Versión:** 1.0.0 | **Estado:** Culminado | **Lenguaje:** PHP (Laravel)
 
 ---
 
 <p align="center">
   <img src="https://img.shields.io/badge/Versión-1.0.0-blue?style=for-the-badge" alt="Versión" />
-  <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=for-the-badge" alt="Estado" />
+  <img src="https://img.shields.io/badge/Estado-Culminado-yellow?style=for-the-badge" alt="Estado" />
   <img src="https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge" alt="Licencia" />
 </p>
 
