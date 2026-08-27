@@ -4,13 +4,37 @@
 
 ---
 
-[Documentación](https://github.com/darwinjcn/inventario-farmacia/blob/main/docs/01.documento-final.pdf)  
-[Licencia](https://github.com/darwinjcn/inventario-farmacia/blob/main/LICENSE)  
-[Diagrama ERD](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/generar-DER-ERD-dbeaver.pdf)  
-[Base de Datos](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/inventario_farmacia_db.sql)  
-[Caso de Uso](https://github.com/darwinjcn/inventario-farmacia/tree/main/captures/diagrama-caso-de-uso)  
-[Vistas del Sistema](https://github.com/darwinjcn/inventario-farmacia/tree/main/captures/vistas-del-sistema)  
-[Diagrama BBDD](https://github.com/darwinjcn/inventario-farmacia/tree/main/captures/bbdd)
+<p align="center">
+  <img src="https://img.shields.io/badge/Versión-1.0.0-blue?style=for-the-badge" alt="Versión" />
+  <img src="https://img.shields.io/badge/Estado-En%20Desarrollo-yellow?style=for-the-badge" alt="Estado" />
+  <img src="https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge" alt="Licencia" />
+</p>
+
+<p align="center">
+  <a href="https://www.php.net/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/PHP-8.1+-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  </a>
+  <a href="https://laravel.com/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Laravel-10.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  </a>
+  <a href="https://getbootstrap.com/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Bootstrap-5.x-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  </a>
+  <a href="https://vitejs.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Vite-4.x-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  </a>
+  <a href="https://laravel-livewire.com/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Livewire-3.x-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire" />
+  </a>
+  <a href="https://alpinejs.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Alpine.js-3.x-8BC0D0?style=for-the-badge&logo=alpinedotjs&logoColor=white" alt="Alpine.js" />
+  </a>
+</p>
+
+---
 
 ---
 
@@ -47,31 +71,41 @@ Facilitar la administración de productos farmacéuticos, optimizando procesos d
 
 ---
 
-## 🖼️ Diagramas
+## 🖼️ Diagramas de Caso de Uso
 
-### 🔗 Diagramas de Caso de Uso
 
-- [**Diagrama HTML**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.html) - Versión interactiva
-- [**Diagrama JPG**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.jpg) - Versión en imagen
+| Diagrama                 | Vista Previa    | Enlace                                                                                                                      |
+| ------------------------ | --------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **Caso de Uso (HTML)**   | Caso de Uso     | [Ver HTML](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.html) |
+| **Caso de Uso (Imagen)** | Caso de Uso JPG | [Ver JPG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/diagrama-caso-de-uso/caso-uso-farmacia.jpg)   |
 
-### 🗃️ Diagramas de Base de Datos
 
-- [**Diagrama ERD (DBeaver)**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/diagrama-erd-inventario_farmacia_bbdd.png) - Diagrama Entidad-Relación
-- [**Vista phpMyAdmin**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/vista-phpmyadmin.png) - Captura de la estructura en phpMyAdmin
+---
+
+## 🗃️ Diagramas de Base de Datos
+
+
+| Diagrama             | Vista Previa     | Enlace                                                                                                                        |
+| -------------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Diagrama ERD**     | Diagrama ERD     | [Ver PNG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/diagrama-erd-inventario_farmacia_bbdd.png) |
+| **Vista phpMyAdmin** | Vista phpMyAdmin | [Ver PNG](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/bbdd/vista-phpmyadmin.png)                      |
+
+
+> **Documentación adicional:** [Diagrama ERD DBeaver (PDF)](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/generar-DER-ERD-dbeaver.pdf)
 
 ---
 
 ## 🖥️ Vistas del Sistema
 
 
-| #   | Vista                                                                                                                                                         | Descripción                                          |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| 1   | [**Pantalla Principal**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/01.pantalla-principal.png)                    | Dashboard con resumen de inventario y estadísticas   |
-| 2   | [**Listado de Medicamentos**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/02.listado-medicamentos.png)             | Lista completa de todos los medicamentos registrados |
-| 3   | [**Listado de Laboratorios**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/03.listado-laboratorios.png)             | Gestión de laboratorios farmacéuticos                |
-| 4   | [**Listado de Categorías**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/04.listado-categorias.png)                 | Clasificación de medicamentos por categorías         |
-| 5   | [**Listado de Proveedores**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/05.listado-proveedores.png)               | Información de todos los proveedores                 |
-| 6   | [**Historial de Movimientos**](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/06.historial-movimiento-inventario.png) | Registro de todas las transacciones de inventario    |
+| #   | Vista                        | Miniatura             | Enlace                                                                                                                                      |
+| --- | ---------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1   | **Pantalla Principal**       | Pantalla Principal    | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/01.pantalla-principal.png)              |
+| 2   | **Listado de Medicamentos**  | Listado Medicamentos  | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/02.listado-medicamentos.png)            |
+| 3   | **Listado de Laboratorios**  | Listado Laboratorios  | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/03.listado-laboratorios.png)            |
+| 4   | **Listado de Categorías**    | Listado Categorías    | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/04.listado-categorias.png)              |
+| 5   | **Listado de Proveedores**   | Listado Proveedores   | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/05.listado-proveedores.png)             |
+| 6   | **Historial de Movimientos** | Historial Movimientos | [Ver Imagen](https://github.com/darwinjcn/inventario-farmacia/blob/main/captures/vistas-del-sistema/06.historial-movimiento-inventario.png) |
 
 
 ---
@@ -81,7 +115,6 @@ Facilitar la administración de productos farmacéuticos, optimizando procesos d
 ### 📄 Scripts SQL
 
 - [**Script de Base de Datos**](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/inventario_farmacia_db.sql) - Script SQL para crear la base de datos completa
-- [**Diagrama ERD (DBeaver)**](https://github.com/darwinjcn/inventario-farmacia/blob/main/sql/generar-DER-ERD-dbeaver.pdf) - Documento PDF con el diagrama Entidad-Relación detallado
 
 ---
 
@@ -428,13 +461,12 @@ Este proyecto está licenciado bajo la **Licencia MIT**. Consulta el archivo [LI
 
 ## 📞 Contacto
 
-
-| Tipo         | Información                                                             |
-| ------------ | ----------------------------------------------------------------------- |
-| **Autor**    | Darwin Colmenares                                                       |
-| **GitHub**   | [@darwinjcn](https://github.com/darwinjcn)                              |
-| **Correo**   | [darwin.colmenares@example.com](mailto:darwin.colmenares@example.com)   |
-| **Proyecto** | [inventario-farmacia](https://github.com/darwinjcn/inventario-farmacia) |
+| Tipo         | Información                                                                 |
+| ------------ | --------------------------------------------------------------------------- |
+| **Autor**    | **Darwin Colmenares**                                                       |
+| **GitHub**   | [@darwinjcn](https://github.com/darwinjcn)                                  |
+| **Correo**   | [colmenaresdarwin06@gmail.com](mailto:colmenaresdarwin06@gmail.com)         |
+| **Proyecto** | [inventario-farmacia](https://github.com/darwinjcn/inventario-farmacia)     |
 
 
 ---
